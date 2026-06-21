@@ -1,0 +1,6 @@
+{
+  "name": "She Can Foundation",
+  "description": "Empowering women and girls through education, mentorship, and leadership opportunities. A single-page web portal highlighting our missions, programs, and impact.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
