@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 node_modules/
 build/
 dist/
@@ -6,3 +7,6 @@ coverage/
 *.log
 .env*
 !.env.example
+=======
+*
+>>>>>>> 3cfe4f8265ccab28337cb0a5f16b0006295f1671
