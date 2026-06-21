@@ -4,8 +4,8 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  return {
-base: '/she-can-foundation-project/',
+ return {
+    base: '/she-can-foundation-project/',
     plugins: [react(), tailwindcss()],
     resolve: {
       alias: {
